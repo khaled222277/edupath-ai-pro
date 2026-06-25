@@ -1,0 +1,26 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+sqlalchemy
+pandas
+
+# existing project deps (used in modules/)
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+langchain-ollama
+pypdf
+flashrank
+PyMuPDF
+ollama
+jobspy
+openpyxl
+langchain-core
+
+# PDF export (professional text PDF + Arabic shaping)
+fpdf2
+arabic-reshaper
+python-bidi
